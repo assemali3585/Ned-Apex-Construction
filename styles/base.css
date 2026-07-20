@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100%;
+}
+body > .content {
+    padding-left: 20%;
+    padding-right: 20%;
+    height: 100vh;
+}
+body > #header, #footer {
+    background-color: #f8f8f8;
+    padding: 0px !important;
+    width: 100%;
+    text-align: center;
+}
