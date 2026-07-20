@@ -4,6 +4,7 @@
 // lijst van css bestanden
 const cssFiles = [
     "styles/base.css",
+    "styles/header.css",
 ];
 
 // lijst van js bestanden

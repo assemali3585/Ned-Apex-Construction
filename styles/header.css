@@ -1,0 +1,50 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #000000;
+    height: 7vw;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.logo > img {
+    height: 6vw;
+    display: block;
+}
+.logo > img:hover {
+    transform: scale(1.1);
+    transition: transform 0.1s ease;
+    cursor: pointer;
+}
+.nav {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.nav > a {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 50px 20px;
+    align-items: end;
+    color: #ffffff;
+    text-decoration: none;
+    width: 100%;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgb(243, 243, 243) 0px 18px 36px -18px inset;
+}
+.nav > a:hover {
+    background-color: #151515;
+    transition: background-color 0.1s ease;
+    font-size: 1.1em;
+    transition: font-size 0.1s ease;
+}
+.header-divider {
+    background-color: #0222ff;
+    height: 10px;
+    margin: 0;
+    padding: 0;
+}
