@@ -1,1 +1,1 @@
-footer.innerHTML = `<p>&copy; 2024 Ned Apex Construction. All rights reserved.</p>`;
+.innerHTML = `<p>&copy; 2024 Ned Apex Construction. All rights reserved.</p>`;

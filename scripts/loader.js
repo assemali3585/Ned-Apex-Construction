@@ -15,7 +15,9 @@ const jsFiles = [
 
 //lijst van fonts
 const fontFiles = [
-  
+  {href: "https://fonts.googleapis.com", crossorigin: true},
+    {href: "https://fonts.gstatic.com", crossorigin: true},
+    {href: "https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap", crossorigin: true}
 ];
 
 const fontStylesheet = "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap";
