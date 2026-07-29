@@ -1,9 +1,10 @@
 .header {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    background-color: #EBEBEB;
-    height: 10%;
+    background-color: #ffff;
+    height: 100px;
 }
 
 .logo {
@@ -26,10 +27,13 @@
 .nav {
     display: flex;
     justify-content: space-between;
-    width: 100%;
+    width: 70%;
+    height: 100%;
+    text-align: center;
 }
 .nav > a {
     display: flex;
+    justify-content: center;
     list-style-type: none;
     margin: 0;
     color: #000000;
@@ -38,16 +42,18 @@
     font-family: 'Rubik', sans-serif;
     letter-spacing: 0.5px;
     width: 100%;
+    align-items: center;
+    height: 100%;
 }
 .nav > a:hover {
     font-size: 1.1em;
     transition: font-size 0.3s ease;
-    box-shadow: 3px -3px 10px 1.5px rgba(0,0,0,0.1);
-    transition: box-shadow 0.3s ease;
+    color: #001EE0;
+    transition: color 0.3s ease;
 }
 .header-divider {
     background-color: #001EE0;
-    height: 10px;
+    height: 6px;
     margin: 0;
     padding: 0;
 }

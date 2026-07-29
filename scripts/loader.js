@@ -5,6 +5,7 @@
 const cssFiles = [
     "styles/base.css",
     "styles/header.css",
+    "styles/footer.css"
 ];
 
 // lijst van js bestanden
@@ -54,7 +55,6 @@ document.addEventListener("DOMContentLoaded", function() {
   loadNextScript();
 });
 
-// Fonts toevoegen
 // Fonts toevoegen
 fontFiles.forEach(file => {
   let link = document.createElement("link");
